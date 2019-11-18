@@ -13,17 +13,17 @@ Checks all generations of all ancestors in familysearch.org and outputs any chan
 `-u`
 `--username`
 
-Familysearch username (no defaults).
+The Familysearch username (no defaults).
 
 `-p`
 `--password`
 
-Familysearch password (no defaults)
+The Familysearch password (no defaults)
 
-`-a`
-`--ancestor`
+`-i`
+`--individual`
 
-The ancestorId: any FamilySearch personId (default: the personId of 'username')
+The FamilySearch ID for one individual (default: the personId of 'username')
 
 `-t`
 `--type`
