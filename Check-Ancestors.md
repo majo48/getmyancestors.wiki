@@ -18,18 +18,18 @@ Familysearch username (no defaults).
 
 Familysearch password (no defaults)
 
--a
---ancestor
+`-a`
+`--ancestor`
 
-Ancestor: any FamilySearch personID (default: the personId of 'username')
+The ancestorId: any FamilySearch personId (default: the personId of 'username')
 
 `-t`
 `--type`
 
-Ancestor type: patriline, matriline, bioline (default)
+The ancestor type: patriline, matriline, bioline (default)
 
 `-o`
 `--output`
 
-Output file name, including absolute path information (fully qualified filename). The stdout information (see above) is redirected to this file.
+The output file name, including absolute path information (fully qualified filename). The stdout information (see above) is redirected to this file.
 
