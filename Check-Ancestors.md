@@ -1,4 +1,4 @@
-This python script keeps a record of all ancestors of one or more persons in a local SQLite database. These records are used to detect any changes (modify, create, delete) in the persons ancestors as registered in familytree.org.
+This python script keeps a record of all ancestors of one or more persons in a local SQLite database. These database records are used to detect any changes (modify, create, delete) in the persons ancestors as registered in familytree.org. A changes is defined as any deviation between the current FamilySearch record and the latest record in SQLite database. 
 
 Run the following at the command line interface:
 
