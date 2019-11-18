@@ -4,7 +4,7 @@ A change is flagged by any deviation between the current FamilySearch record and
 
 Run the following at the command line interface:
 
-`python3 checkancestors.py`
+`python3 checkmyancestors.py`
 
 Checks all generations of all ancestors in familysearch.org and outputs any changes to the  (stdout) terminal (will prompt for username and password for accessing familysearch.org).
 
