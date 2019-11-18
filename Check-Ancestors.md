@@ -10,17 +10,21 @@ Checks all generations of all ancestors in familysearch.org and outputs any chan
 
 `-u`
 `--username`
+
 Familysearch username
 
 `-p`
 `--password`
+
 Familysearch password
 
 `-t`
 `--type`
+
 Ancestor type: patriline, matriline, bioline
 
 `-o`
 `--output`
+
 Output file name, including absolute path information (fully qualifies filename).
 
