@@ -30,8 +30,8 @@ The FamilySearch ID for one individual (default: the ID of 'username')
 
 The ancestor type: patriline, matriline, bioline (default)
 
-`-o`
-`--output`
+`-d`
+`--debug`
 
-The output file name, including absolute path information (fully qualified filename). The stdout information (see above) is redirected to this file.
+Enable debug information (-d on) or disable debug information (-d off) (default is disabled)
 
