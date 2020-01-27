@@ -33,5 +33,5 @@ The ancestor type: patriline, matriline, bioline (default)
 `-d`
 `--debug`
 
-Enable debug information (-d on) or disable debug information (-d off) (default is disabled)
+Enable debug information (-d on) or disable debug information (-d off, default)
 
