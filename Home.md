@@ -5,7 +5,7 @@ Contents of this repo:
 2. New script majo48/getmyancestors/**checkmyancestors.py** plus the contents of folder majo48/getmyancestors/checkmyancestors. 
     * Compares the contents of family search trees against a SQLite database.
     * Detects tree deletions, new ancestors, changed ancestors in FamilySearch (extends Watchlists).
-    * Work in progress!
+    * Detects circular references.
 3. Try this out any time you please.
 
 
